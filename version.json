@@ -1,15 +1,15 @@
 {
-  "version": "0.1.2",
-  "build": "3",
-  "channel": "alpha.3",
+  "version": "0.1.3",
+  "build": "4",
+  "channel": "alpha.4",
   "bundleIdentifier": "com.engaze.pastebook",
   "minimumSystemVersion": "26.0",
-  "releaseTag": "v0.1.2",
-  "releaseTitle": "Pastebook 0.1.2 (alpha)",
+  "releaseTag": "v0.1.3",
+  "releaseTitle": "Pastebook 0.1.3 (alpha)",
   "releasesRepository": "PrerakGada/pastebook-releases",
-  "homebrewVersion": "0.1.2",
+  "homebrewVersion": "0.1.3",
   "assets": {
-    "dmg": "Pastebook-0.1.2.dmg",
-    "zip": "Pastebook-0.1.2.zip"
+    "dmg": "Pastebook-0.1.3.dmg",
+    "zip": "Pastebook-0.1.3.zip"
   }
 }
