@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Pastebook</title>
+    <link>https://pastebook.prerakgada.in/</link>
+    <description>Pastebook updates</description>
+    <language>en</language>
+    <item>
+      <title>Pastebook 0.1.3 (alpha)</title>
+      <pubDate>Fri, 04 Dec 2026 10:19:46 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/PrerakGada/pastebook-releases/releases/tag/v0.1.3</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[<p>Pastebook 0.1.3 is the fourth alpha and introduces automatic in-app updates. Existing users need to update manually once (<code>brew upgrade --cask pastebook</code>, or download the disk image below); after this release, Pastebook checks for and installs future updates automatically.</p>
+<h3>New</h3>
+<ul><li><strong>Automatic beta updates (Sparkle 2.10):</strong> Pastebook now checks for new alpha builds automatically (hourly and shortly after launch), downloads signed updates in the background, and verifies every update with an EdDSA signature before extraction.</li><li><strong>Shelf top-bar update pill:</strong> When a new build is ready, an accent pill (<code>Restart to Update</code> / <code>Update …</code>) appears right in the Shelf top bar, alongside an item in the Shelf <code>…</code> menu.</li><li><strong>Menu-bar indicator and row:</strong> The menu-bar icon shows an accent dot badge when an update is available, with a prominent top row and <code>Check for Updates…</code> in the menu-bar menu and main app menu.</li><li><strong>Settings controls:</strong> A sidebar update card and <code>Updates</code> controls in Settings › General and Settings › About let you check on demand or toggle automatic checks and background downloads.</li></ul>
+<h3>Privacy</h3>
+<p>Update checks fetch the signed appcast from <code>PrerakGada/pastebook-releases</code> with system profiling turned off—no hardware profile, clips, history, vault, or settings are sent. Feedback still sends only when you press Send.</p>
+<p>Everything from 0.1.2 is included: Report a Problem / Send Feedback, Settings › Storage, the shelf's app filter, and the refreshed look.</p>
+<h3>Known gaps</h3>
+<p>This is an alpha. Requires a Mac with Apple Silicon and macOS 26 or newer.</p>
+<p>© 2026 Engaze</p>]]></description>
+      <enclosure url="https://github.com/PrerakGada/pastebook-releases/releases/download/v0.1.3/Pastebook-0.1.3.zip" length="17109347" type="application/octet-stream" sparkle:edSignature="HhjW/fLpPWCJXK2HsgWzKG1MoF5iDFa+WrUqELheG6wTqHruxe0+6mY/mWtHmmD+ZCJKQv2nFS48LSeqlazqAw=="/>
+    </item>
+  </channel>
+</rss>
